@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "JustAlexx"
+    ],
+    "environment": "*",
+    "id": "alex",
+    "version": "1.0.0",
+    "name": "Alex's Heroes",
+    "description": "Crowned SMP's Superhero Addon pack!",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

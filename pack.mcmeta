@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "alex",
+        "pack_format": 15,
+        "description": "Crowned SMP's Superhero Addon pack!",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
